@@ -10,7 +10,7 @@ If you don't have all the unusual adapters the RPI Zero needs to be setup locall
 
 The important pins of the BME680 we will need are the vcc(positive), ground(negative), sci(i2c) and the sda(i2c) pin. We will have to connect those pins to the same pins on the Raspberry Pi Zero. Now it depends if you have a RPI Zero W or RPI Zero WH, on the W you will have to solder the connections while on the WH version you can use breadboard cables or any kind of HATs that fit.
 
-![RPI Zero Pinout](resources/raspberry-pi-pinout.png)
+![RPI Zero Pinout](https://github.com/Runkunkun/webthing-bme680-weatherstation/blob/master/resources/raspberry-pi-pinout.png?raw=true)
 
 I would advise you to not solder the sensor directly to the RPI, because the heat coming from it could effect your measurements.
 
