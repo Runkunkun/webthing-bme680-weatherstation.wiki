@@ -1,7 +1,6 @@
 # Weatherstation BME680 Wiki
 
-<ol>
- <li>Setting up your Pi</li>
- <li>Setting up the Webthing</li>
- <li>Code Documentary</li>
-</ol>
+1. [Setting up your Raspberry Pi Zero W(H)](https://github.com/Runkunkun/webthing-bme680-weatherstation/wiki/Raspberry-Pi-Zero-W(H))
+2. Setting up the Webthing
+3. Code Documentary
+
