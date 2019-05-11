@@ -16,4 +16,4 @@ I would advise you to not solder the sensor directly to the RPI, because the hea
 
 ## Start your RPI
 
-Now you should be ready to boot your RPI up and start to setup the software!  
+Now you should be ready to boot your RPI up! The next thing youn should do is enable I2C on your RPI, for that type in `sudo raspi-config` into the console. There you can navigate to "Interface Options" and enable I2C after this you can exit the config.
