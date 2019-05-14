@@ -22,3 +22,5 @@ You should run `i2cdetect -y 1` now there should appear a number in the matrix l
 
 ## Run it!
 
+Now you can run it by typing in `python3 app.py` or you run the screen script `./screen` if you want the program to run in a screen.
+Now you should be able to add it in your Mozilla Webthing Gateway either as an temperature sensor or multilevel sensor whether you want the temperature displayed or air quality to be displayed in big. 
